@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Fútbol Quest — Soccer trivia adventure</title>
+<meta name="description" content="Create a baller, answer soccer trivia to win matches, rescue your team across 200 levels. No ads, ever. Free to try."/>
+<style>
+  :root{--g1:#1d8a55;--g2:#0a3a2b;--gold:#ffd24d;--ink:#0b3d2e}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#10231b;background:#f4f7f5}
+  .hero{background:linear-gradient(180deg,var(--g1),var(--g2));color:#fff;text-align:center;padding:64px 20px 72px}
+  .hero h1{font-size:clamp(40px,8vw,76px);font-weight:900;margin:0;letter-spacing:-2px}
+  .hero h1 .q{color:var(--gold)}
+  .hero p{font-size:clamp(17px,3.6vw,22px);color:#cdeede;font-weight:700;margin:14px 0 28px}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+  .badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-weight:800;font-size:14px}
+  .cta{display:inline-block;background:var(--gold);color:var(--ink);font-weight:900;font-size:19px;padding:15px 30px;border-radius:14px;text-decoration:none;margin:8px}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .card h3{margin:0 0 8px;font-size:19px}
+  .card p{margin:0;color:#4a5a51;line-height:1.5}
+  footer{text-align:center;color:#6a7d72;padding:32px 20px;font-size:14px}
+  footer a{color:#1d8a55;font-weight:700}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>FÚTBOL <span class="q">QUEST</span></h1>
+    <p>Soccer trivia turned into an adventure.</p>
+    <div>
+      <a class="cta" href="#" id="ios">Download on the App Store</a>
+      <a class="cta" href="#" id="android">Get it on Google Play</a>
+    </div>
+    <div class="badges">
+      <span class="badge">No ads, ever</span>
+      <span class="badge">No data collected</span>
+      <span class="badge">Plays offline</span>
+      <span class="badge">Free to try</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="grid">
+      <div class="card"><h3>⚽ A real story</h3><p>Climb 200 levels across 5 stages, free your teammates one match at a time, and face a boss in every chapter — with cutscenes along the way.</p></div>
+      <div class="card"><h3>🧠 1,500+ questions</h3><p>Passing, defending, goalkeeping, set pieces, skills and more — easy to expert, so it grows with the player.</p></div>
+      <div class="card"><h3>🎨 Make your player</h3><p>Boy or girl, skin tone, hairstyles, kit, shorts, boots and number. Your baller shows up on the pitch.</p></div>
+      <div class="card"><h3>🏟️ Watch your team grow</h3><p>Rescue teammates and your squad fills the field, building real formations as you go.</p></div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Darius Walters · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:futbolquest.support@gmail.com">Support</a>
+  </footer>
+  <!-- TODO: paste your real App Store + Google Play links into the two CTA buttons above (ids: ios, android). -->
+</body>
+</html>
